@@ -9,7 +9,7 @@ void SysTick_Hanlder(void) {
 
     // Если режим "минания" включен, и прошло 500мс
     if (mode == 1 && (sys_ticks % 500 == 0)) {
-        GPIOA->ODR ^= GPIO_ODR_ODR5; // Инвентируем состояние светодиода PA5
+        GPIOA->ODR ^= GPIO_ODR_ODR_5; // Инвентируем состояние светодиода PA5
     }
 }
 
